@@ -40,41 +40,41 @@ The project follows a simple static website architecture. HTML files are respons
 ```text
 My-First-Website/
 │
-├── 📄 index.html
+├──  index.html
 │   └── Main/home page of the website.
 │       Contains the primary structure, content, navigation,
 │       and links to other pages.
 │
-├── 📄 form.html
+├──  form.html
 │   └── Form page of the website.
 │       Contains the HTML structure for collecting
 │       user input through forms.
 │
-├── 📄 fav_song.html
+├──  fav_song.html
 │   └── Favorite song/music page.
 │       Contains the page structure and content
 │       related to the favorite song section.
 │
-├── 📁 css/
+├──  css/
 │   └── Contains all CSS files used to style the website.
 │       Handles layout, colors, fonts, spacing,
 │       animations, responsiveness, and overall appearance.
 │
-├── 📁 fonts/
+├──  fonts/
 │   └── Contains custom font files used throughout
 │       the website to provide the desired typography.
 │
-├── 📁 images/
+├──  images/
 │   └── Contains image assets used by the website,
 │       including backgrounds, illustrations,
 │       icons, and other visual elements.
 │
-├── 📁 music/
+├──  music/
 │   └── Contains audio/music files used by the website.
 │       These files are used for the music-related
 │       sections and pages.
 │
-└── 📁 video/
+└──  video/
     └── Contains video files used by the website.
         These files provide multimedia/video content
         for the website.
